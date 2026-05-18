@@ -1,4 +1,4 @@
-# 📊 CSC40070 — Bank Marketing Data Visualisation & Classification
+# 📊 CSC-40048 — Bank Marketing Data Visualisation & Classification
 
 > A data science project analysing the **UCI Bank Marketing Dataset** to predict whether a client will subscribe to a term deposit, using exploratory data analysis and multiple machine learning classifiers.
 
