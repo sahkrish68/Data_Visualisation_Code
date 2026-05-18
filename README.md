@@ -225,7 +225,7 @@ Reveals that clients under 30 and over 60 are disproportionately more likely to 
 ## Author
 
 **Krish Bikram Sah**
-*BSc Computer Science*
+*MSc Advanced Computing*
 Module: **CSC40070 — Data Visualisation**
 
 ---
